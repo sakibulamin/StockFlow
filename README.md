@@ -53,15 +53,6 @@ Python is an optional alternative for serving the project locally; it is not req
 
 > **Important:** Do not open `index.html` directly using a `file://` URL. The JavaScript files use ES modules, so the application should be served over HTTP using Live Server or another local static server.
 
-### Optional: Run with Python
-
-If Python 3 is installed, run this command from the project root:
-
-```bash
-python -m http.server 4173
-```
-
-Then open `http://localhost:4173` in your browser.
 
 ## Demo data and LocalStorage
 
