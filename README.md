@@ -29,7 +29,6 @@ The application runs in the browser and uses **LocalStorage** to save data. It d
 - Visual Studio Code.
 - The **Live Server** extension for Visual Studio Code.
 
-Python is an optional alternative for serving the project locally; it is not required when using Live Server.
 
 ## Run locally
 
