@@ -1,0 +1,10 @@
+{
+  "name": "stockflow-inventory-management",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Vanilla JavaScript inventory and order management assessment project",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
